@@ -622,7 +622,7 @@ instance isArtinianRing_of_local_dim0_noetherian [IsLocalRing R] : IsArtinianRin
   infer_instance
 
 open Order
-instance : IsArtinianRing R := by
+instance isArtinianRing_of_dim0_noetherian : IsArtinianRing R := by
   rcases subsingleton_or_nontrivial R with H | _
   · exact isArtinian_of_finite
   · have i1 (i : PrimeSpectrum R) : IsNoetherianRing (Localization.AtPrime i.asIdeal) :=
